@@ -6,6 +6,7 @@ sudo apt-get update || true
 sudo apt-get install -y openjdk-17-jdk-headless unzip wget
 export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
 export ANDROID_HOME=$HOME/android-sdk
+unset ANDROID_SDK_ROOT
 SM=$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager
 if [ ! -x "$SM" ]; then
   wget -O /tmp/cli.zip https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
